@@ -1,8 +1,8 @@
 {
-  "last_incident": "2026-11-24T00:00:00+08:00",
-  "last_incident_title": "自動偵測：戴捕活該被推？蔣少宏為兄弟出氣遭網友炎上 公開發520字聲明道歉了 | 民視新聞網",
-  "auto_updated": false,
-  "last_updated": "2026-12-03T08:04:51.035014+08:00",
+  "last_incident": "2026-11-25T00:00:00+08:00",
+  "last_incident_title": "自動偵測：不滿上課規範！中教大男大生持刀抵女師脖子嗆「滅了她」 被法辦稱：不後悔、不道歉",
+  "auto_updated": true,
+  "last_updated": "2026-12-04T10:57:15.840526+08:00",
   "incidents": [
     {
       "date": "2026-04-22",
@@ -194,6 +194,13 @@
     }
   ],
   "recent_news": [
+    {
+      "date": "2026-11-25",
+      "title": "不滿上課規範！中教大男大生持刀抵女師脖子嗆「滅了她」 被法辦稱：不後悔、不道歉",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NZDVURFNLRHRLYzhJMmp4ZGZuRmFmXzBtb1B3ODFWaVE2SU4ySkU0MmhSS2lpYXpzUG1GcTlJMEQwN0ZSZk0zdi1Ic25sNkNKd2M5aW5ScEZxNE0?oc=5",
+      "source": "google.com",
+      "high_confidence": true
+    },
     {
       "date": "2026-11-24",
       "title": "戴捕活該被推？蔣少宏為兄弟出氣遭網友炎上 公開發520字聲明道歉了 | 民視新聞網",
@@ -886,13 +893,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxOY1hnVWhpOFVLU1FCdkZCaTFKeklMMDEtYjNUQmZYZUZrLU9mM1B0OEplLUE3Vkd1WE5pZ0RrOThHaG9scUVoT1Z2ZnNuc09XWGxsZUVLM0tnUW1Rc0R4YkNsX3Q5ZjdNWUVlUnc0TUVZVEpyNUV4azZ1UkdRRk9pZjJKMHB0clZWQmNrZlZtLVBiT2dsemdvcGVVdDh6NjUwMEFmSEpXZGNpNm9aeEI4RERPQWhab1lSYkJ2T1NyQ0gxd0FVeFNVcEVZZ3BnTjBsbEJsMkRRQjNYTWljVGtiT1ppS0tmSm5IV1MwazBMdHBVNXM3M1R5dkZNVXVnMHdsRWRvdjZuUndYSksxUFhlRE9COXY1d0pnMU1HSlluTnVLM0V3RmI5SnE5TE94OVNpVHd0NWJqbGEtRDVBajd6eUdOSExKZnhzSGstSVo1NUN3d0JGcDBJSWFRaG9oQzl5NkkzV3hQUW44N181TVMwYXFrbDAwV1ZoOW5NT1czTHd3R2wxSktRRlV4QU16Vm43czNCdGdqa056dXZhVjZxelNkeTVLaTN5aHhxYmVlcmV3b2dUd0ZQTENMejQ3cks4UlJSYkxGQk8tSnNoMG84Z0o3Xzk4X3FrVTRyd2NXWDhhaWFWUVZTcUlEU0hGMTg0eWllQ2hmYW42WE5iT1NLT1hpZzVaYWFBYTNrNUEzeWxTbUM4SHVkSUlmeDN1ZFpBSU5vcy0wclBZSjM0NlF1NjU5ZXdFVXFUajk5ckZWQlQyMG5Hb3RXLVJfVVdMRlNaODBUakNqMXZnSXM?oc=5",
       "source": "google.com",
       "high_confidence": true
-    },
-    {
-      "date": "2026-04-30",
-      "title": "中文系也全英語授課 政策亂象挨批",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYUltLXhyZHk5eDJYRWlxTUVUeTVzOTgtOFMydDJqNnpUdmtPVzY2WnNpTllLLVp1QkxNUE9zWVlfeXFyTEgtVGdSczJyajh2aWpBbk1pNUpmU3huczRGNFBRMkptQlE4YXBCNTlWUGt0Umt3RGU4NlRUUG1ZRF8xY1RRX09zWGZCa0RWMTVMWm1kd25xVm9ZWENGUHpHSk4tZVhDN0U0N0NYMW82b1JudXpHNy1vTFdZNWxveUplcmMyUHJLdlBqZk1BQUpFa2dnM0RpeTBsU1Q1WGx6dk85dUhrNzYxM0hkT0ZQOWczd2ktRmd0UVNGMXRMQWxqdUlFZ1R6UlhWdzFBQQ?oc=5",
-      "source": "google.com",
-      "high_confidence": false
     }
   ]
 }
