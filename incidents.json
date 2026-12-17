@@ -1,8 +1,8 @@
 {
-  "last_incident": "2026-11-25T00:00:00+08:00",
-  "last_incident_title": "自動偵測：不滿上課規範！中教大男大生持刀抵女師脖子嗆「滅了她」 被法辦稱：不後悔、不道歉",
-  "auto_updated": false,
-  "last_updated": "2026-12-16T21:17:00.540485+08:00",
+  "last_incident": "2026-12-17T00:00:00+08:00",
+  "last_incident_title": "自動偵測：海盜王牌續約話題遭炎上！女友怒嗆報導可恥 史基斯急澄清 | TVBS",
+  "auto_updated": true,
+  "last_updated": "2026-12-17T16:11:33.823194+08:00",
   "incidents": [
     {
       "date": "2026-04-22",
@@ -194,6 +194,13 @@
     }
   ],
   "recent_news": [
+    {
+      "date": "2026-12-17",
+      "title": "海盜王牌續約話題遭炎上！女友怒嗆報導可恥 史基斯急澄清 | TVBS",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yVXRmU2FESVVzd1hMZEk3dFBWT1VoWTlHWG81bHpkVEJmODlEbzc1XzhHcWwwR1ktUFZGZlQ2RHZJTzliUlhydjVMZ3RhUVBwelNQUzl3?oc=5",
+      "source": "google.com",
+      "high_confidence": true
+    },
     {
       "date": "2026-12-07",
       "title": "台積電潛規則？魏哲家提結婚升遷政策！律師點出勞資3大爭議",
@@ -884,13 +891,6 @@
       "date": "2026-05-06",
       "title": "救安鼠之亂 北市推「鼠類偵防師」挨批",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82VG04ZlFXRkJzMWhJMHgxeFJaamJVVVo4cDlZX3RraXhrc0I3dm5GQThNb1J2NmJib3doNTROMldVYW10UnE0WjRMRGVwVWkzQUtXQ3FtemhpcWpWc2tR0gFkQVVfeXFMTTZfUjBIYlV5RWJDU1c4cG00WDJNQmk2RFY5MDlVemNnZkNmQmlXSFpwMVduQnVoMTcxV1E2czZqV3lOd3JHNnNMY1hNc21mUXY4WkpUVUVXX2tWcjM0dXBUUHl4ZQ?oc=5",
-      "source": "google.com",
-      "high_confidence": false
-    },
-    {
-      "date": "2026-04-23",
-      "title": "運動訓練權威管理和霸凌僅一線之隔 律師曝孩子1舉動恐是求救訊號",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11dlBjc3BlbXhjZEYzaDNHSXlzYVlKQVFnYVUtcUllSGlCanpkLTdZeHBkMGhJUEZHZUd4T0JoLXpTZGF6cFBEUTJvRVFRc3Vp0gFWQVVfeXFMTl9HRVN1RUNGbW1reVRKaktRTDg0SUhTLXFfVjFSNkZycllNclNPSmdiM2ZoTWs0d1RydVBGZEdCN0F6a1BBcFdPaW5LMjhPX0t6THhCckE?oc=5",
       "source": "google.com",
       "high_confidence": false
     }
